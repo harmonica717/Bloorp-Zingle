@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://bvlqfvidxfqb6"]
+
+[ext_resource type="Texture2D" uid="uid://wxigp5gaioie" path="res://Assets (Images)/titleScreen.png" id="1_ak2if"]
+[ext_resource type="Script" uid="uid://pae3lxecykee" path="res://title_screen_bg.gd" id="2_ig5kc"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_05l2w"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="TitleScreenBG" type="Sprite2D" parent="."]
+position = Vector2(575.25, 324.49997)
+scale = Vector2(0.89960945, 0.8958333)
+texture = ExtResource("1_ak2if")
+script = ExtResource("2_ig5kc")
+
+[node name="StartButton" type="Button" parent="."]
+offset_left = 321.0
+offset_top = 513.0
+offset_right = 824.0
+offset_bottom = 595.0
+theme_override_styles/normal = SubResource("StyleBoxEmpty_05l2w")
+
+[connection signal="pressed" from="StartButton" to="TitleScreenBG" method="_on_start_button_pressed"]
